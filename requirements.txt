@@ -1,0 +1,12 @@
+crewai==0.28.8
+crewai_tools==0.1.7
+langchain_openai==0.0.5
+python-dotenv==1.0.0
+tensorflow>=2.15.0
+streamlit
+gradio
+huggingface_hub
+tavily-python==0.7.12
+fastapi
+uvicorn
+pydantic[email]
